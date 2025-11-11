@@ -1,0 +1,125 @@
+/* src/assets/main.css */
+
+/* Remove the old base import — not needed anymore */
+/* @import './base.css'; */
+
+/* Global dark theme */
+:root { color-scheme: dark; }
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #app {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #0b0c0f;
+  color: #e5e7eb;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+}
+
+/* Reset Vue’s default app layout */
+#app {
+  margin: 0;
+  padding: 0;
+  max-width: none;
+  text-align: left;
+  display: block;
+}
+
+/* Simple link styling (optional) */
+a {
+  color: #3b82f6;
+  text-decoration: none;
+  transition: 0.2s;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive fix for small screens */
+@media (max-width: 600px) {
+  body {
+    padding: 1rem;
+  }
+
+  table {
+    display: block;
+    overflow-x: auto;
+  }
+}
+
+/* Ensure button labels are visible on our light buttons */
+button {
+  color: #111;                 /* dark text */
+  font-weight: 500;
+}
+
+button[disabled] {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* (optional) nicer inputs on dark bg */
+input, select, textarea {
+  color: #e5e7eb;
+  background: #0f1115;
+  border: 1px solid #2b2f36;
+}
+
+/* Our "primary" blue buttons already set color inline, but if you want a class: */
+/* .btn-primary { background:#2563eb; color:#fff; } */
+
+/* Buttons & inputs */
+button {
+  color: #111;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.btn {
+  padding: .45rem .75rem;
+  border: 1px solid #2b2f36;
+  border-radius: .45rem;
+  background: #111318;
+  color: #e5e7eb;
+}
+.btn:hover { background: #171a20; }
+
+.btn-primary {
+  border-color: #1e40af;
+  background: #2563eb;
+  color: #fff;
+}
+.btn-danger {
+  border-color: #7f1d1d;
+  background: #b91c1c;
+  color: #fff;
+}
+.btn-ghost {
+  background: #0f1115;
+  color: #e5e7eb;
+}
+
+.input {
+  padding: .5rem .6rem;
+  border: 1px solid #2b2f36;
+  border-radius: .4rem;
+  background: #0f1115;
+  color: #e5e7eb;
+}
+
+/* Empty state */
+.empty {
+  border: 1px dashed #2b2f36;
+  border-radius: .75rem;
+  padding: 1.25rem;
+  text-align: center;
+  color: #a1a1aa;
+}
+
